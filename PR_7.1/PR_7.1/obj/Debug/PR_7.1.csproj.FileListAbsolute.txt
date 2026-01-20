@@ -1,0 +1,8 @@
+C:\Users\shchu\source\repos\PR_7.1\PR_7.1\bin\Debug\PR_7.1.exe.config
+C:\Users\shchu\source\repos\PR_7.1\PR_7.1\bin\Debug\PR_7.1.exe
+C:\Users\shchu\source\repos\PR_7.1\PR_7.1\bin\Debug\PR_7.1.pdb
+C:\Users\shchu\source\repos\PR_7.1\PR_7.1\obj\Debug\PR_7.1.csproj.AssemblyReference.cache
+C:\Users\shchu\source\repos\PR_7.1\PR_7.1\obj\Debug\PR_7.1.csproj.CoreCompileInputs.cache
+C:\Users\shchu\source\repos\PR_7.1\PR_7.1\obj\Debug\PR_7.1.exe
+C:\Users\shchu\source\repos\PR_7.1\PR_7.1\obj\Debug\PR_7.1.pdb
+C:\Users\shchu\source\repos\PR_7.1\PR_7.1\obj\Debug\PR_7.1.exe.config
